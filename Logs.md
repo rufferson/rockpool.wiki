@@ -4,7 +4,7 @@ This is simple - just get to the command-line (CLI) with either Terminal program
 
 `/usr/bin/rockpool`
 
-Note: Make sure client is not running before starting it, only one instance of GUI could be running, all otthers will segfault.
+Note: Make sure client is not running before starting it, only one instance of GUI could be running, all others will segfault.
 
 ## Server (service, daemon)
 
