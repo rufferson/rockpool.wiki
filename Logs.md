@@ -4,6 +4,8 @@ This is simple - just get to the command-line (CLI) with either Terminal program
 
 `/usr/bin/rockpool`
 
+Note: Make sure client is not running before starting it, only one instance of GUI could be running, all otthers will segfault.
+
 ## Server (service, daemon)
 
 There are 3 main options to collect service logs:
