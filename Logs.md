@@ -24,11 +24,11 @@ If you're not sure you can reproduce the issue after service restart - this opti
 
 ### Pebble SDK Tool
 
-If you have Pebble SDK installed and your PC is in the same (W)LAN as your Jolla - you can enable Developer Connection and use command
+If you have Pebble SDK installed and your PC is in the same (W)LAN as your Jolla - you can enable Developer Connection and from PC where pebble SDK is installed use command
 
 `pebble logs --phone <jolla's fqdn or ip> -vv`
 
-to get all logs - from the daemon and watches.
+to get all logs - from the daemon and watches. This method does not require service restart or CLI access.
 
 ### System Journal
 
