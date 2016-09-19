@@ -8,11 +8,29 @@ Note: Make sure client is not running before starting it, only one instance of G
 
 ## Server (service, daemon)
 
+Service logging changed since release 1.3 where default Qt logging handler is intercepted by DevConnection and handled separately. As such you need to check which release you're running and act accordingly. A rule of thumb - go to Developer Tools from main app page and check if you can dump service logs and/or change logging severity. If you can - you're running recent release and can use new way, otherwise use old way.
+
+### Prior to 1.3
+
 There are 3 main options to collect service logs:
 
 * Start daemon from CLI
 * Use [Pebble SDK](https://developer.pebble.com/sdk/install/linux/)
 * Use system journal
+
+### Latest (after 1.3)
+
+Pebble SDK option still remains as it's always available. But logging to STDERR is changed and by default is now supressed to just Crit/Fatal severity. Debug and Warnings are not logged by default.
+
+To enable full debug to STDOUT and hence use CLI/Journal option you need to change log verbosity in Developer Tools menu.
+
+Alternatively the logs could be dumped into separate file now using Client (GUI) or DBus calls.
+
+### Dump Logs
+
+In recent version the logs could be dumped now to /tmp/rockpoold.<random>.log file. This dump could be enabled or disabled in Developer Tools menu, the file also could be sent over the mail from the same menu. When enabled - the setting is preserved over service restart hence the rockpoold will continue dumping logs to file on restart. The file of course will be newly created on each restart.
+
+Note: /tmp uses tmpfs and hence volatile partition, it's content is not preserved over reboot. Also there's no rotation and/or size control for the logs, so if your phone is rarely rebooted and rockpoold is rarely restarted - it may create quite a big log file. 
 
 ### Start Daemon from CLI
 
