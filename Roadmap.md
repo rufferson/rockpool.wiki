@@ -1,6 +1,7 @@
 # Tactical
 
 * Weather GUI
+* Developer Logs GUI
 * New Pebble Platforms
 * WhereAmI canned message
 
