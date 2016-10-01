@@ -1,10 +1,10 @@
 # Tactical
 
-* Weather GUI
-* Developer Logs GUI
-* New Pebble Platforms
-* WhereAmI canned message
-* Implement AccountToken call
+* Weather GUI (v1.3)
+* Developer Logs GUI (v1.3)
+* New Pebble Platforms (v1.4)
+* WhereAmI canned message (v1.5)
+* Implement AccountToken call (v1.5)
 
 # Strategic
 
