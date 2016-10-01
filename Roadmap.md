@@ -10,3 +10,7 @@
 
 * IBM Watson dictation driver
 * Companion API
+
+# Out Of Scope
+
+* Health API/Data processing 
