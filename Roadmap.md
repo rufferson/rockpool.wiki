@@ -6,7 +6,7 @@
 * WhereAmI canned message
 * Implement AccountToken call
 
-# Strategical
+# Strategic
 
 * IBM Watson dictation driver
 * Companion API
