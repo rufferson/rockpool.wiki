@@ -4,6 +4,7 @@
 * Developer Logs GUI
 * New Pebble Platforms
 * WhereAmI canned message
+* Implement AccountToken call
 
 # Strategical
 
